@@ -646,11 +646,11 @@ mod test {
             Any::from(vec![
                 Any::from(HashMap::from([(
                     "array".to_string(),
-                    Any::Array(Arc::<[Any; 0]>::default()),
+                    Any::Array(Arc::new([])),
                 )])),
                 Any::from(HashMap::from([(
                     "array".to_string(),
-                    Any::Array(Arc::<[Any; 0]>::default()),
+                    Any::Array(Arc::new([])),
                 )])),
             ]),
         )])
